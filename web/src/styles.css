@@ -618,6 +618,7 @@ select {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  min-height: 112px;
 }
 
 .qa-exploration-fact span {
@@ -628,6 +629,8 @@ select {
 .qa-exploration-fact strong {
   font-size: 1.02rem;
   color: var(--text);
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .qa-action-card {
@@ -836,6 +839,84 @@ select {
 
 .code-card-toggle {
   text-align: left;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 14px;
+}
+
+.code-card {
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.code-card:hover,
+.code-card:focus-within {
+  border-color: rgba(41, 192, 168, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.generated-tests-files-block {
+  margin-top: 18px;
+}
+
+.generated-tests-files-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.generated-tests-files-head h3 {
+  margin: 8px 0 0;
+}
+
+.generated-tests-files-head p {
+  margin: 12px 0 0;
+}
+
+.generated-tests-files {
+  gap: 14px;
+}
+
+.code-card-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.code-card-copy h3,
+.code-card-copy p {
+  margin: 0;
+}
+
+.code-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+.code-card-hint {
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.code-card-cta {
+  transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.code-card:hover .code-card-cta,
+.code-card:focus-within .code-card-cta {
+  border-color: rgba(41, 192, 168, 0.28);
+  background: rgba(41, 192, 168, 0.12);
+  color: var(--text);
+}
+
+.code-card-cta.expanded {
+  border-color: rgba(41, 192, 168, 0.24);
 }
 
 .code-snippet-block {
@@ -1596,6 +1677,12 @@ select {
   .suite-head,
   .code-card-header {
     flex-direction: column;
+  }
+
+  .generated-tests-files-head,
+  .code-card-actions {
+    align-items: flex-start;
+    justify-content: flex-start;
   }
 
   .strategy-confidence,
