@@ -1,0 +1,1154 @@
+{
+  "schema_version": "browser_discovery.v1",
+  "phase": "browser_discovery",
+  "generated_at": "2026-05-09T13:55:23.522659+00:00",
+  "engine_used": "playwright",
+  "target": {
+    "url": "https://theqahub.es",
+    "final_url": null,
+    "title": null,
+    "reachable": false
+  },
+  "runtime_discovery": {
+    "rendering_signals": [],
+    "internal_links": [],
+    "external_links": [],
+    "clickables": [],
+    "forms": [],
+    "inputs": [],
+    "storage": {
+      "localStorage": [],
+      "sessionStorage": []
+    },
+    "cookies": [],
+    "redirects": []
+  },
+  "network_capture": {
+    "requests": [],
+    "xhr_fetch_requests": [],
+    "failed_requests": [],
+    "failed_requests_grouped": [],
+    "third_party_requests": [],
+    "first_party_requests": [],
+    "third_party_summary": [],
+    "first_party_summary": [],
+    "third_party_domains": [],
+    "first_party_domains": []
+  },
+  "runtime_errors": {
+    "console_errors": [],
+    "page_errors": [],
+    "browser_runtime_error": {
+      "type": "browser_runtime_error",
+      "category": "sandbox",
+      "message": "Chromium no pudo arrancar por restricciones de permisos o sandbox del entorno.",
+      "actionable_hint": "Ejecuta en un entorno con permisos para Chromium o prueba chromium.launch(args=['--no-sandbox']) solo en entornos controlados.",
+      "raw_error": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /home/diego/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-zCPLyU --remote-debugging-pipe --no-startup-window\n<launched> pid=17\n[pid=17][err] [0509/155523.257540:FATAL:content/browser/sandbox_host_linux.cc:41] Check failed: . shutdown: Operation not permitted (1)\nCall log:\n  - <launching> /home/diego/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-zCPLyU --remote-debugging-pipe --no-startup-window\n  - <launched> pid=17\n  - [pid=17][err] [0509/155523.257540:FATAL:content/browser/sandbox_host_linux.cc:41] Check failed: . shutdown: Operation not permitted (1)\n  - [pid=17] <gracefully close start>\n  - [pid=17] <kill>\n  - [pid=17] <will force kill>\n  - [pid=17] <process did exit: exitCode=null, signal=SIGTRAP>\n  - [pid=17] starting temporary directories cleanup\n  - [pid=17] finished temporary directories cleanup\n  - [pid=17] <gracefully close end>\n"
+    }
+  },
+  "structured_evidence": {
+    "internal_links": [],
+    "external_links": [],
+    "clickables": [],
+    "forms": [],
+    "inputs": [],
+    "storage_keys": [],
+    "network_failures": [],
+    "api_candidates": [],
+    "auth_candidates": []
+  },
+  "inferences": {
+    "application_type": {
+      "value": null,
+      "confidence": 0.0,
+      "evidence": [],
+      "type": "hypothesis"
+    },
+    "frontend_framework": {
+      "value": "Unknown",
+      "confidence": 0.0,
+      "evidence": [],
+      "type": "hypothesis"
+    },
+    "auth_model": {
+      "value": null,
+      "confidence": 0.0,
+      "evidence": [],
+      "type": "hypothesis"
+    },
+    "risk_hypotheses": []
+  },
+  "risk_findings": [],
+  "navigation_flows": [],
+  "recommendations": {
+    "engine_resolution": {
+      "requested_engine": "auto",
+      "selected_engine": {
+        "id": "playwright",
+        "name": "Playwright",
+        "status": "available",
+        "description": "Motor moderno y estable para exploracion browser con buena cobertura de runtime, red y storage.",
+        "best_for": [
+          "SPA React/Vue/Angular",
+          "CI/CD moderno",
+          "discovery con mucha actividad JS",
+          "microfrontends modernos"
+        ],
+        "not_recommended_for": [
+          "entornos que dependen de stacks Selenium heredados",
+          "equipos atados a tooling Java-only legacy"
+        ],
+        "technical_factors": {
+          "js_runtime_visibility": "strong",
+          "cross_browser_model": "single-api multi-browser",
+          "network_observability": "strong"
+        },
+        "pros": [
+          "Excelente estabilidad en apps renderizadas por JS",
+          "Modelo consistente para Chromium, Firefox y WebKit",
+          "Muy buena captura de consola, red y storage"
+        ],
+        "cons": [
+          "Introduce runtime y browsers propios a gestionar",
+          "No siempre encaja con organizaciones estandarizadas en Selenium"
+        ],
+        "decision_criteria": [
+          "SPAs modernas",
+          "necesidad de observabilidad profunda",
+          "equipos de plataforma modernos"
+        ],
+        "required_runtime": [
+          "playwright python package",
+          "browser binaries"
+        ],
+        "supported_browsers": [
+          "Chromium",
+          "Firefox",
+          "WebKit"
+        ],
+        "supported_languages": [
+          "Python",
+          "TypeScript",
+          "Java",
+          "C#",
+          "Go"
+        ],
+        "cloud_ci_fit": "Muy bueno en pipelines modernos con containers o runners efimeros",
+        "enterprise_fit": "Bueno, especialmente en equipos que ya aceptan toolchains modernos",
+        "maintenance_cost": "Moderado",
+        "complexity_level": "Intermedia"
+      },
+      "recommended_engine": {
+        "id": "playwright",
+        "name": "Playwright",
+        "status": "available",
+        "description": "Motor moderno y estable para exploracion browser con buena cobertura de runtime, red y storage.",
+        "best_for": [
+          "SPA React/Vue/Angular",
+          "CI/CD moderno",
+          "discovery con mucha actividad JS",
+          "microfrontends modernos"
+        ],
+        "not_recommended_for": [
+          "entornos que dependen de stacks Selenium heredados",
+          "equipos atados a tooling Java-only legacy"
+        ],
+        "technical_factors": {
+          "js_runtime_visibility": "strong",
+          "cross_browser_model": "single-api multi-browser",
+          "network_observability": "strong"
+        },
+        "pros": [
+          "Excelente estabilidad en apps renderizadas por JS",
+          "Modelo consistente para Chromium, Firefox y WebKit",
+          "Muy buena captura de consola, red y storage"
+        ],
+        "cons": [
+          "Introduce runtime y browsers propios a gestionar",
+          "No siempre encaja con organizaciones estandarizadas en Selenium"
+        ],
+        "decision_criteria": [
+          "SPAs modernas",
+          "necesidad de observabilidad profunda",
+          "equipos de plataforma modernos"
+        ],
+        "required_runtime": [
+          "playwright python package",
+          "browser binaries"
+        ],
+        "supported_browsers": [
+          "Chromium",
+          "Firefox",
+          "WebKit"
+        ],
+        "supported_languages": [
+          "Python",
+          "TypeScript",
+          "Java",
+          "C#",
+          "Go"
+        ],
+        "cloud_ci_fit": "Muy bueno en pipelines modernos con containers o runners efimeros",
+        "enterprise_fit": "Bueno, especialmente en equipos que ya aceptan toolchains modernos",
+        "maintenance_cost": "Moderado",
+        "complexity_level": "Intermedia"
+      },
+      "alternative_engines": [
+        {
+          "id": "puppeteer",
+          "name": "Puppeteer",
+          "status": "planned",
+          "description": "Motor centrado en Chromium con gran control sobre apps JS y buena integracion con observabilidad de bajo nivel.",
+          "best_for": [
+            "SPAs Chromium-first",
+            "instrumentacion profunda en Chrome",
+            "observabilidad runtime"
+          ],
+          "not_recommended_for": [
+            "estrategias multi-browser fuertes",
+            "organizaciones que necesitan IE/legacy tooling"
+          ],
+          "technical_factors": {
+            "js_runtime_visibility": "strong",
+            "cross_browser_model": "limited",
+            "cdp_control": "strong"
+          },
+          "pros": [
+            "Control muy fino sobre Chromium/CDP",
+            "Buen encaje para apps modernas intensivas en JS"
+          ],
+          "cons": [
+            "Menor neutralidad multi-browser",
+            "Menor valor si la empresa exige browser parity amplia"
+          ],
+          "decision_criteria": [
+            "observabilidad profunda en Chromium",
+            "plataformas Chrome-centric",
+            "necesidad de CDP detallado"
+          ],
+          "required_runtime": [
+            "node or compatible runtime",
+            "browser binaries"
+          ],
+          "supported_browsers": [
+            "Chromium",
+            "Chrome"
+          ],
+          "supported_languages": [
+            "JavaScript",
+            "TypeScript",
+            "community bindings"
+          ],
+          "cloud_ci_fit": "Muy bueno en entornos Chromium-first",
+          "enterprise_fit": "Bueno si la estandarizacion browser no exige mucha amplitud",
+          "maintenance_cost": "Moderado",
+          "complexity_level": "Intermedia"
+        },
+        {
+          "id": "selenium",
+          "name": "Selenium",
+          "status": "planned",
+          "description": "Motor clasico con gran alcance enterprise y compatibilidad amplia, especialmente util en paisajes legacy y cross-browser.",
+          "best_for": [
+            "enterprise tradicional",
+            "apps legacy",
+            "necesidad fuerte de cross-browser",
+            "gobierno corporativo"
+          ],
+          "not_recommended_for": [
+            "prototipos ligeros que buscan observabilidad profunda sin overhead",
+            "equipos que priorizan DX moderna"
+          ],
+          "technical_factors": {
+            "legacy_fit": "strong",
+            "cross_browser_model": "strong",
+            "runtime_observability": "moderate"
+          },
+          "pros": [
+            "Amplia adopcion corporativa",
+            "Compatibilidad extensa con browsers y grids",
+            "Muy buen encaje en paisajes de automatizacion tradicionales"
+          ],
+          "cons": [
+            "Mayor friccion operativa que motores mas modernos",
+            "La captura de observabilidad puede requerir mas piezas auxiliares"
+          ],
+          "decision_criteria": [
+            "gobierno enterprise",
+            "necesidad de compatibilidad amplia",
+            "ecosistemas legacy"
+          ],
+          "required_runtime": [
+            "selenium bindings",
+            "browser drivers or grid"
+          ],
+          "supported_browsers": [
+            "Chrome",
+            "Firefox",
+            "Edge",
+            "Safari",
+            "remote grids"
+          ],
+          "supported_languages": [
+            "Java",
+            "Python",
+            "C#",
+            "JavaScript",
+            "Ruby",
+            "Kotlin"
+          ],
+          "cloud_ci_fit": "Bueno si ya existe grid o servicio gestionado",
+          "enterprise_fit": "Excelente en organizaciones tradicionales",
+          "maintenance_cost": "Alto-moderado",
+          "complexity_level": "Media-alta"
+        },
+        {
+          "id": "raw_cdp",
+          "name": "Raw CDP",
+          "status": "planned",
+          "description": "Capa de control de muy bajo nivel sobre Chrome DevTools Protocol para casos que piden maxima instrumentacion y control tecnico.",
+          "best_for": [
+            "instrumentacion avanzada",
+            "observabilidad profunda",
+            "analisis runtime especializado"
+          ],
+          "not_recommended_for": [
+            "equipos que necesitan velocidad de adopcion",
+            "landscapes multi-browser",
+            "operacion simple"
+          ],
+          "technical_factors": {
+            "low_level_control": "very-strong",
+            "browser_scope": "chromium-only",
+            "maintenance_profile": "high"
+          },
+          "pros": [
+            "Maximo control tecnico sobre eventos del browser",
+            "Permite modelos de exploracion muy customizados"
+          ],
+          "cons": [
+            "Coste alto de mantenimiento",
+            "Mayor complejidad y menor portabilidad"
+          ],
+          "decision_criteria": [
+            "telemetria avanzada",
+            "casos de producto muy especializados",
+            "necesidad de control CDP puro"
+          ],
+          "required_runtime": [
+            "cdp client",
+            "chromium-compatible browser"
+          ],
+          "supported_browsers": [
+            "Chromium",
+            "Chrome",
+            "Edge Chromium"
+          ],
+          "supported_languages": [
+            "varios, segun cliente CDP"
+          ],
+          "cloud_ci_fit": "Bueno si el equipo acepta mayor complejidad operativa",
+          "enterprise_fit": "Selectivo, mas comun en plataformas expertas que en equipos generalistas",
+          "maintenance_cost": "Alto",
+          "complexity_level": "Alta"
+        }
+      ],
+      "reasons": [
+        "Recomendacion tecnica principal: Playwright.",
+        "El engine seleccionado para ejecutar discovery es Playwright."
+      ],
+      "fallback_used": false
+    },
+    "engine_matrix": [
+      {
+        "factor": "SPA moderna",
+        "playwright": {
+          "rating": "Muy bueno",
+          "description": "Espera runtime JS con bastante estabilidad y ofrece buena observabilidad del render inicial.",
+          "impact": "Reduce ruido operativo en apps React, Vue, Angular y microfrontends modernos."
+        },
+        "puppeteer": {
+          "rating": "Muy bueno",
+          "description": "Excelente encaje cuando el landscape es Chromium-first y la app depende mucho de JS.",
+          "impact": "Muy fuerte para SPAs modernas, con menos neutralidad multi-browser."
+        },
+        "selenium": {
+          "rating": "Adecuado",
+          "description": "Puede explorar SPAs, pero suele requerir mas disciplina operativa y soporte adicional.",
+          "impact": "Funciona, aunque no suele ser la opcion mas eficiente para discovery intensivo en JS."
+        },
+        "raw_cdp": {
+          "rating": "Excelente en casos expertos",
+          "description": "Permite inspeccion extremadamente detallada del runtime Chromium.",
+          "impact": "Muy potente si el equipo puede asumir complejidad alta."
+        }
+      },
+      {
+        "factor": "Cross-browser",
+        "playwright": {
+          "rating": "Muy bueno",
+          "description": "Provee una API consistente sobre Chromium, Firefox y WebKit.",
+          "impact": "Facilita discovery comparable en varios browsers con menor friccion."
+        },
+        "puppeteer": {
+          "rating": "Limitado",
+          "description": "Su fortaleza real sigue siendo Chromium.",
+          "impact": "No es la mejor base si el producto necesita amplitud browser como requisito central."
+        },
+        "selenium": {
+          "rating": "Muy bueno",
+          "description": "Su alcance historico y ecosistema lo hacen fuerte en escenarios cross-browser.",
+          "impact": "Encaja bien en organizaciones donde browser parity pesa mucho."
+        },
+        "raw_cdp": {
+          "rating": "Reducido",
+          "description": "CDP puro es esencialmente Chromium-centric.",
+          "impact": "No conviene si se necesita exploracion amplia entre motores de navegador."
+        }
+      },
+      {
+        "factor": "Captura de red",
+        "playwright": {
+          "rating": "Muy bueno",
+          "description": "Permite observar requests, respuestas y actividad fetch/xhr con una API madura.",
+          "impact": "Aporta discovery util sin introducir demasiada complejidad adicional."
+        },
+        "puppeteer": {
+          "rating": "Muy bueno",
+          "description": "La observabilidad de red sobre Chromium es muy solida.",
+          "impact": "Especialmente atractivo para apps modernas donde la red explica gran parte del comportamiento."
+        },
+        "selenium": {
+          "rating": "Adecuado con piezas extra",
+          "description": "Puede cubrirlo, aunque a menudo con proxies, drivers extendidos o tooling complementario.",
+          "impact": "Mayor friccion para obtener la misma profundidad de telemetria."
+        },
+        "raw_cdp": {
+          "rating": "Excelente",
+          "description": "Permite control muy fino del plano de red a nivel de protocolo.",
+          "impact": "Ideal cuando la telemetria de red es una prioridad de producto."
+        }
+      },
+      {
+        "factor": "Storage/cookies",
+        "playwright": {
+          "rating": "Muy bueno",
+          "description": "Expone cookies y storage con una interfaz muy directa.",
+          "impact": "Permite inferir auth, persistencia y session bootstrap con poco esfuerzo."
+        },
+        "puppeteer": {
+          "rating": "Muy bueno",
+          "description": "Buen acceso al estado del browser, especialmente en Chromium.",
+          "impact": "Muy util en SPAs que guardan tokens o metadata en storage."
+        },
+        "selenium": {
+          "rating": "Adecuado",
+          "description": "Cookies estan bien cubiertas; storage puede requerir mas JS auxiliar.",
+          "impact": "Suficiente para discovery general, menos elegante para inspeccion profunda."
+        },
+        "raw_cdp": {
+          "rating": "Excelente",
+          "description": "Acceso tecnico muy fino al estado del browser y su persistencia.",
+          "impact": "Muy potente para diagnostico y producto de observabilidad avanzado."
+        }
+      },
+      {
+        "factor": "Console/page errors",
+        "playwright": {
+          "rating": "Muy bueno",
+          "description": "Captura bien errores de consola y runtime con un modelo consistente.",
+          "impact": "Muy valioso para entender apps rotas o parcialmente renderizadas."
+        },
+        "puppeteer": {
+          "rating": "Muy bueno",
+          "description": "Gran visibilidad en Chromium sobre errores runtime y telemetria de pagina.",
+          "impact": "Fuerte para apps frontend complejas o con problemas intermitentes de render."
+        },
+        "selenium": {
+          "rating": "Adecuado",
+          "description": "Puede cubrirlo, pero no siempre con la misma ergonomia o completitud nativa.",
+          "impact": "Suficiente en enterprise, menos fino para observabilidad de producto."
+        },
+        "raw_cdp": {
+          "rating": "Excelente",
+          "description": "Muy fuerte para recibir eventos detallados del runtime del browser.",
+          "impact": "Ideal si el producto necesita mucha precision tecnica en runtime."
+        }
+      },
+      {
+        "factor": "Apps legacy",
+        "playwright": {
+          "rating": "Bueno con limites contextuales",
+          "description": "Puede explorar muchas apps legacy, aunque no siempre es el fit organizacional mas natural.",
+          "impact": "Tecnicamente capaz, pero no siempre el camino con menos friccion corporativa."
+        },
+        "puppeteer": {
+          "rating": "Limitado",
+          "description": "Encaja peor si el legacy no es Chromium-centric o depende de entornos muy tradicionales.",
+          "impact": "No suele ser la primera recomendacion para paisajes heredados grandes."
+        },
+        "selenium": {
+          "rating": "Muy bueno",
+          "description": "Su historia y ecosistema enterprise le dan ventaja clara en legado y grids existentes.",
+          "impact": "Suele ser la apuesta mas realista para organizaciones tradicionales."
+        },
+        "raw_cdp": {
+          "rating": "Selectivo",
+          "description": "Demasiado especializado para gran parte de los paisajes legacy generalistas.",
+          "impact": "Solo tiene sentido en equipos expertos con necesidades muy concretas."
+        }
+      },
+      {
+        "factor": "CI/CD cloud",
+        "playwright": {
+          "rating": "Muy bueno",
+          "description": "Funciona bien en runners efimeros y pipelines modernos con browsers gestionados.",
+          "impact": "Acelera adopcion en plataformas cloud-native."
+        },
+        "puppeteer": {
+          "rating": "Muy bueno",
+          "description": "Muy comodo en pipelines Chromium-first y workflows centrados en Node/JS.",
+          "impact": "Gran fit para stacks web modernos de baja friccion operativa."
+        },
+        "selenium": {
+          "rating": "Adecuado",
+          "description": "Puede funcionar muy bien, pero a menudo con grids o piezas de infraestructura adicionales.",
+          "impact": "Mas peso operativo comparado con motores mas modernos."
+        },
+        "raw_cdp": {
+          "rating": "Bueno para equipos expertos",
+          "description": "Escala bien si el equipo domina el stack y acepta mayor complejidad.",
+          "impact": "Poderoso, pero no es la opcion mas simple para la mayoria de equipos."
+        }
+      },
+      {
+        "factor": "Enterprise tradicional",
+        "playwright": {
+          "rating": "Bueno",
+          "description": "Cada vez encaja mejor, aunque depende de la madurez y gobernanza del equipo.",
+          "impact": "Puede entrar bien en empresas modernas o en transformacion, no siempre en las mas conservadoras."
+        },
+        "puppeteer": {
+          "rating": "Variable",
+          "description": "Su foco Chromium y ecosistema JS puede gustar menos en organizaciones muy estandarizadas.",
+          "impact": "Puede verse como menos alineado con modelos corporativos tradicionales."
+        },
+        "selenium": {
+          "rating": "Muy bueno",
+          "description": "Es la referencia habitual en muchos paisajes corporativos y centros de excelencia QA.",
+          "impact": "Suele reducir resistencia organizacional y reusa experiencia interna existente."
+        },
+        "raw_cdp": {
+          "rating": "Selectivo",
+          "description": "Es mas comun en plataformas expertas que en marcos enterprise generalistas.",
+          "impact": "Gran poder tecnico, menor facilidad de adopcion corporativa amplia."
+        }
+      },
+      {
+        "factor": "Complejidad mantenimiento",
+        "playwright": {
+          "rating": "Equilibrada",
+          "description": "Ofrece buen balance entre potencia y coste de operacion.",
+          "impact": "Buena opcion cuando discovery necesita escalar sin explotar el coste tecnico."
+        },
+        "puppeteer": {
+          "rating": "Moderada",
+          "description": "Puede mantenerse bien si el dominio browser es principalmente Chromium.",
+          "impact": "El coste crece cuando se necesita mas amplitud de browsers o abstracciones extra."
+        },
+        "selenium": {
+          "rating": "Mas pesada",
+          "description": "La amplitud de compatibilidad suele venir con mas piezas operativas.",
+          "impact": "Puede ser muy razonable en enterprise, aunque no suele ser la opcion mas ligera."
+        },
+        "raw_cdp": {
+          "rating": "Alta exigencia",
+          "description": "Su poder tecnico se paga con complejidad y mantenimiento mas alto.",
+          "impact": "Solo compensa si el producto realmente aprovecha ese nivel de control."
+        }
+      },
+      {
+        "factor": "Control tecnico bajo nivel",
+        "playwright": {
+          "rating": "Bueno",
+          "description": "Ofrece bastante control sin bajar al nivel mas crudo del protocolo.",
+          "impact": "Muy util para la mayoria de necesidades de discovery sin excesiva complejidad."
+        },
+        "puppeteer": {
+          "rating": "Muy bueno",
+          "description": "Tiene un encaje natural cuando se quiere acercarse mucho a Chromium/CDP.",
+          "impact": "Buena opcion intermedia entre DX y control bajo nivel."
+        },
+        "selenium": {
+          "rating": "Limitado",
+          "description": "Su fortaleza no es el control fino del runtime sino la compatibilidad amplia.",
+          "impact": "Puede quedarse corto para discovery muy orientado a observabilidad profunda."
+        },
+        "raw_cdp": {
+          "rating": "Excelente",
+          "description": "Es la opcion mas fuerte cuando el producto necesita control directo del protocolo.",
+          "impact": "Maximo poder tecnico, con coste alto de especializacion."
+        }
+      }
+    ],
+    "next_questions": []
+  },
+  "url": "https://theqahub.es",
+  "final_url": null,
+  "title": null,
+  "rendering_signals": [],
+  "internal_links": [],
+  "external_links": [],
+  "clickables": [],
+  "forms": [],
+  "inputs": [],
+  "console_errors": [],
+  "page_errors": [],
+  "network_requests": [],
+  "xhr_fetch_requests": [],
+  "cookies": [],
+  "storage": {
+    "localStorage": [],
+    "sessionStorage": []
+  },
+  "redirects": [],
+  "timings": {
+    "open_ms": 1078,
+    "service_ms": 1092
+  },
+  "metadata": {
+    "pages_visited": 0,
+    "seed_page_snapshot": {},
+    "screenshots": [],
+    "options": {
+      "depth": 1,
+      "timeout_ms": 15000,
+      "capture_screenshots": false,
+      "max_pages": 10
+    },
+    "discovery_context": {
+      "phase1_signals": {},
+      "engine_resolution": {
+        "requested_engine": "auto",
+        "selected_engine": {
+          "id": "playwright",
+          "name": "Playwright",
+          "status": "available",
+          "description": "Motor moderno y estable para exploracion browser con buena cobertura de runtime, red y storage.",
+          "best_for": [
+            "SPA React/Vue/Angular",
+            "CI/CD moderno",
+            "discovery con mucha actividad JS",
+            "microfrontends modernos"
+          ],
+          "not_recommended_for": [
+            "entornos que dependen de stacks Selenium heredados",
+            "equipos atados a tooling Java-only legacy"
+          ],
+          "technical_factors": {
+            "js_runtime_visibility": "strong",
+            "cross_browser_model": "single-api multi-browser",
+            "network_observability": "strong"
+          },
+          "pros": [
+            "Excelente estabilidad en apps renderizadas por JS",
+            "Modelo consistente para Chromium, Firefox y WebKit",
+            "Muy buena captura de consola, red y storage"
+          ],
+          "cons": [
+            "Introduce runtime y browsers propios a gestionar",
+            "No siempre encaja con organizaciones estandarizadas en Selenium"
+          ],
+          "decision_criteria": [
+            "SPAs modernas",
+            "necesidad de observabilidad profunda",
+            "equipos de plataforma modernos"
+          ],
+          "required_runtime": [
+            "playwright python package",
+            "browser binaries"
+          ],
+          "supported_browsers": [
+            "Chromium",
+            "Firefox",
+            "WebKit"
+          ],
+          "supported_languages": [
+            "Python",
+            "TypeScript",
+            "Java",
+            "C#",
+            "Go"
+          ],
+          "cloud_ci_fit": "Muy bueno en pipelines modernos con containers o runners efimeros",
+          "enterprise_fit": "Bueno, especialmente en equipos que ya aceptan toolchains modernos",
+          "maintenance_cost": "Moderado",
+          "complexity_level": "Intermedia"
+        },
+        "recommended_engine": {
+          "id": "playwright",
+          "name": "Playwright",
+          "status": "available",
+          "description": "Motor moderno y estable para exploracion browser con buena cobertura de runtime, red y storage.",
+          "best_for": [
+            "SPA React/Vue/Angular",
+            "CI/CD moderno",
+            "discovery con mucha actividad JS",
+            "microfrontends modernos"
+          ],
+          "not_recommended_for": [
+            "entornos que dependen de stacks Selenium heredados",
+            "equipos atados a tooling Java-only legacy"
+          ],
+          "technical_factors": {
+            "js_runtime_visibility": "strong",
+            "cross_browser_model": "single-api multi-browser",
+            "network_observability": "strong"
+          },
+          "pros": [
+            "Excelente estabilidad en apps renderizadas por JS",
+            "Modelo consistente para Chromium, Firefox y WebKit",
+            "Muy buena captura de consola, red y storage"
+          ],
+          "cons": [
+            "Introduce runtime y browsers propios a gestionar",
+            "No siempre encaja con organizaciones estandarizadas en Selenium"
+          ],
+          "decision_criteria": [
+            "SPAs modernas",
+            "necesidad de observabilidad profunda",
+            "equipos de plataforma modernos"
+          ],
+          "required_runtime": [
+            "playwright python package",
+            "browser binaries"
+          ],
+          "supported_browsers": [
+            "Chromium",
+            "Firefox",
+            "WebKit"
+          ],
+          "supported_languages": [
+            "Python",
+            "TypeScript",
+            "Java",
+            "C#",
+            "Go"
+          ],
+          "cloud_ci_fit": "Muy bueno en pipelines modernos con containers o runners efimeros",
+          "enterprise_fit": "Bueno, especialmente en equipos que ya aceptan toolchains modernos",
+          "maintenance_cost": "Moderado",
+          "complexity_level": "Intermedia"
+        },
+        "alternative_engines": [
+          {
+            "id": "puppeteer",
+            "name": "Puppeteer",
+            "status": "planned",
+            "description": "Motor centrado en Chromium con gran control sobre apps JS y buena integracion con observabilidad de bajo nivel.",
+            "best_for": [
+              "SPAs Chromium-first",
+              "instrumentacion profunda en Chrome",
+              "observabilidad runtime"
+            ],
+            "not_recommended_for": [
+              "estrategias multi-browser fuertes",
+              "organizaciones que necesitan IE/legacy tooling"
+            ],
+            "technical_factors": {
+              "js_runtime_visibility": "strong",
+              "cross_browser_model": "limited",
+              "cdp_control": "strong"
+            },
+            "pros": [
+              "Control muy fino sobre Chromium/CDP",
+              "Buen encaje para apps modernas intensivas en JS"
+            ],
+            "cons": [
+              "Menor neutralidad multi-browser",
+              "Menor valor si la empresa exige browser parity amplia"
+            ],
+            "decision_criteria": [
+              "observabilidad profunda en Chromium",
+              "plataformas Chrome-centric",
+              "necesidad de CDP detallado"
+            ],
+            "required_runtime": [
+              "node or compatible runtime",
+              "browser binaries"
+            ],
+            "supported_browsers": [
+              "Chromium",
+              "Chrome"
+            ],
+            "supported_languages": [
+              "JavaScript",
+              "TypeScript",
+              "community bindings"
+            ],
+            "cloud_ci_fit": "Muy bueno en entornos Chromium-first",
+            "enterprise_fit": "Bueno si la estandarizacion browser no exige mucha amplitud",
+            "maintenance_cost": "Moderado",
+            "complexity_level": "Intermedia"
+          },
+          {
+            "id": "selenium",
+            "name": "Selenium",
+            "status": "planned",
+            "description": "Motor clasico con gran alcance enterprise y compatibilidad amplia, especialmente util en paisajes legacy y cross-browser.",
+            "best_for": [
+              "enterprise tradicional",
+              "apps legacy",
+              "necesidad fuerte de cross-browser",
+              "gobierno corporativo"
+            ],
+            "not_recommended_for": [
+              "prototipos ligeros que buscan observabilidad profunda sin overhead",
+              "equipos que priorizan DX moderna"
+            ],
+            "technical_factors": {
+              "legacy_fit": "strong",
+              "cross_browser_model": "strong",
+              "runtime_observability": "moderate"
+            },
+            "pros": [
+              "Amplia adopcion corporativa",
+              "Compatibilidad extensa con browsers y grids",
+              "Muy buen encaje en paisajes de automatizacion tradicionales"
+            ],
+            "cons": [
+              "Mayor friccion operativa que motores mas modernos",
+              "La captura de observabilidad puede requerir mas piezas auxiliares"
+            ],
+            "decision_criteria": [
+              "gobierno enterprise",
+              "necesidad de compatibilidad amplia",
+              "ecosistemas legacy"
+            ],
+            "required_runtime": [
+              "selenium bindings",
+              "browser drivers or grid"
+            ],
+            "supported_browsers": [
+              "Chrome",
+              "Firefox",
+              "Edge",
+              "Safari",
+              "remote grids"
+            ],
+            "supported_languages": [
+              "Java",
+              "Python",
+              "C#",
+              "JavaScript",
+              "Ruby",
+              "Kotlin"
+            ],
+            "cloud_ci_fit": "Bueno si ya existe grid o servicio gestionado",
+            "enterprise_fit": "Excelente en organizaciones tradicionales",
+            "maintenance_cost": "Alto-moderado",
+            "complexity_level": "Media-alta"
+          },
+          {
+            "id": "raw_cdp",
+            "name": "Raw CDP",
+            "status": "planned",
+            "description": "Capa de control de muy bajo nivel sobre Chrome DevTools Protocol para casos que piden maxima instrumentacion y control tecnico.",
+            "best_for": [
+              "instrumentacion avanzada",
+              "observabilidad profunda",
+              "analisis runtime especializado"
+            ],
+            "not_recommended_for": [
+              "equipos que necesitan velocidad de adopcion",
+              "landscapes multi-browser",
+              "operacion simple"
+            ],
+            "technical_factors": {
+              "low_level_control": "very-strong",
+              "browser_scope": "chromium-only",
+              "maintenance_profile": "high"
+            },
+            "pros": [
+              "Maximo control tecnico sobre eventos del browser",
+              "Permite modelos de exploracion muy customizados"
+            ],
+            "cons": [
+              "Coste alto de mantenimiento",
+              "Mayor complejidad y menor portabilidad"
+            ],
+            "decision_criteria": [
+              "telemetria avanzada",
+              "casos de producto muy especializados",
+              "necesidad de control CDP puro"
+            ],
+            "required_runtime": [
+              "cdp client",
+              "chromium-compatible browser"
+            ],
+            "supported_browsers": [
+              "Chromium",
+              "Chrome",
+              "Edge Chromium"
+            ],
+            "supported_languages": [
+              "varios, segun cliente CDP"
+            ],
+            "cloud_ci_fit": "Bueno si el equipo acepta mayor complejidad operativa",
+            "enterprise_fit": "Selectivo, mas comun en plataformas expertas que en equipos generalistas",
+            "maintenance_cost": "Alto",
+            "complexity_level": "Alta"
+          }
+        ],
+        "reasons": [
+          "Recomendacion tecnica principal: Playwright.",
+          "El engine seleccionado para ejecutar discovery es Playwright."
+        ],
+        "fallback_used": false
+      },
+      "engine_matrix": [
+        {
+          "factor": "SPA moderna",
+          "playwright": {
+            "rating": "Muy bueno",
+            "description": "Espera runtime JS con bastante estabilidad y ofrece buena observabilidad del render inicial.",
+            "impact": "Reduce ruido operativo en apps React, Vue, Angular y microfrontends modernos."
+          },
+          "puppeteer": {
+            "rating": "Muy bueno",
+            "description": "Excelente encaje cuando el landscape es Chromium-first y la app depende mucho de JS.",
+            "impact": "Muy fuerte para SPAs modernas, con menos neutralidad multi-browser."
+          },
+          "selenium": {
+            "rating": "Adecuado",
+            "description": "Puede explorar SPAs, pero suele requerir mas disciplina operativa y soporte adicional.",
+            "impact": "Funciona, aunque no suele ser la opcion mas eficiente para discovery intensivo en JS."
+          },
+          "raw_cdp": {
+            "rating": "Excelente en casos expertos",
+            "description": "Permite inspeccion extremadamente detallada del runtime Chromium.",
+            "impact": "Muy potente si el equipo puede asumir complejidad alta."
+          }
+        },
+        {
+          "factor": "Cross-browser",
+          "playwright": {
+            "rating": "Muy bueno",
+            "description": "Provee una API consistente sobre Chromium, Firefox y WebKit.",
+            "impact": "Facilita discovery comparable en varios browsers con menor friccion."
+          },
+          "puppeteer": {
+            "rating": "Limitado",
+            "description": "Su fortaleza real sigue siendo Chromium.",
+            "impact": "No es la mejor base si el producto necesita amplitud browser como requisito central."
+          },
+          "selenium": {
+            "rating": "Muy bueno",
+            "description": "Su alcance historico y ecosistema lo hacen fuerte en escenarios cross-browser.",
+            "impact": "Encaja bien en organizaciones donde browser parity pesa mucho."
+          },
+          "raw_cdp": {
+            "rating": "Reducido",
+            "description": "CDP puro es esencialmente Chromium-centric.",
+            "impact": "No conviene si se necesita exploracion amplia entre motores de navegador."
+          }
+        },
+        {
+          "factor": "Captura de red",
+          "playwright": {
+            "rating": "Muy bueno",
+            "description": "Permite observar requests, respuestas y actividad fetch/xhr con una API madura.",
+            "impact": "Aporta discovery util sin introducir demasiada complejidad adicional."
+          },
+          "puppeteer": {
+            "rating": "Muy bueno",
+            "description": "La observabilidad de red sobre Chromium es muy solida.",
+            "impact": "Especialmente atractivo para apps modernas donde la red explica gran parte del comportamiento."
+          },
+          "selenium": {
+            "rating": "Adecuado con piezas extra",
+            "description": "Puede cubrirlo, aunque a menudo con proxies, drivers extendidos o tooling complementario.",
+            "impact": "Mayor friccion para obtener la misma profundidad de telemetria."
+          },
+          "raw_cdp": {
+            "rating": "Excelente",
+            "description": "Permite control muy fino del plano de red a nivel de protocolo.",
+            "impact": "Ideal cuando la telemetria de red es una prioridad de producto."
+          }
+        },
+        {
+          "factor": "Storage/cookies",
+          "playwright": {
+            "rating": "Muy bueno",
+            "description": "Expone cookies y storage con una interfaz muy directa.",
+            "impact": "Permite inferir auth, persistencia y session bootstrap con poco esfuerzo."
+          },
+          "puppeteer": {
+            "rating": "Muy bueno",
+            "description": "Buen acceso al estado del browser, especialmente en Chromium.",
+            "impact": "Muy util en SPAs que guardan tokens o metadata en storage."
+          },
+          "selenium": {
+            "rating": "Adecuado",
+            "description": "Cookies estan bien cubiertas; storage puede requerir mas JS auxiliar.",
+            "impact": "Suficiente para discovery general, menos elegante para inspeccion profunda."
+          },
+          "raw_cdp": {
+            "rating": "Excelente",
+            "description": "Acceso tecnico muy fino al estado del browser y su persistencia.",
+            "impact": "Muy potente para diagnostico y producto de observabilidad avanzado."
+          }
+        },
+        {
+          "factor": "Console/page errors",
+          "playwright": {
+            "rating": "Muy bueno",
+            "description": "Captura bien errores de consola y runtime con un modelo consistente.",
+            "impact": "Muy valioso para entender apps rotas o parcialmente renderizadas."
+          },
+          "puppeteer": {
+            "rating": "Muy bueno",
+            "description": "Gran visibilidad en Chromium sobre errores runtime y telemetria de pagina.",
+            "impact": "Fuerte para apps frontend complejas o con problemas intermitentes de render."
+          },
+          "selenium": {
+            "rating": "Adecuado",
+            "description": "Puede cubrirlo, pero no siempre con la misma ergonomia o completitud nativa.",
+            "impact": "Suficiente en enterprise, menos fino para observabilidad de producto."
+          },
+          "raw_cdp": {
+            "rating": "Excelente",
+            "description": "Muy fuerte para recibir eventos detallados del runtime del browser.",
+            "impact": "Ideal si el producto necesita mucha precision tecnica en runtime."
+          }
+        },
+        {
+          "factor": "Apps legacy",
+          "playwright": {
+            "rating": "Bueno con limites contextuales",
+            "description": "Puede explorar muchas apps legacy, aunque no siempre es el fit organizacional mas natural.",
+            "impact": "Tecnicamente capaz, pero no siempre el camino con menos friccion corporativa."
+          },
+          "puppeteer": {
+            "rating": "Limitado",
+            "description": "Encaja peor si el legacy no es Chromium-centric o depende de entornos muy tradicionales.",
+            "impact": "No suele ser la primera recomendacion para paisajes heredados grandes."
+          },
+          "selenium": {
+            "rating": "Muy bueno",
+            "description": "Su historia y ecosistema enterprise le dan ventaja clara en legado y grids existentes.",
+            "impact": "Suele ser la apuesta mas realista para organizaciones tradicionales."
+          },
+          "raw_cdp": {
+            "rating": "Selectivo",
+            "description": "Demasiado especializado para gran parte de los paisajes legacy generalistas.",
+            "impact": "Solo tiene sentido en equipos expertos con necesidades muy concretas."
+          }
+        },
+        {
+          "factor": "CI/CD cloud",
+          "playwright": {
+            "rating": "Muy bueno",
+            "description": "Funciona bien en runners efimeros y pipelines modernos con browsers gestionados.",
+            "impact": "Acelera adopcion en plataformas cloud-native."
+          },
+          "puppeteer": {
+            "rating": "Muy bueno",
+            "description": "Muy comodo en pipelines Chromium-first y workflows centrados en Node/JS.",
+            "impact": "Gran fit para stacks web modernos de baja friccion operativa."
+          },
+          "selenium": {
+            "rating": "Adecuado",
+            "description": "Puede funcionar muy bien, pero a menudo con grids o piezas de infraestructura adicionales.",
+            "impact": "Mas peso operativo comparado con motores mas modernos."
+          },
+          "raw_cdp": {
+            "rating": "Bueno para equipos expertos",
+            "description": "Escala bien si el equipo domina el stack y acepta mayor complejidad.",
+            "impact": "Poderoso, pero no es la opcion mas simple para la mayoria de equipos."
+          }
+        },
+        {
+          "factor": "Enterprise tradicional",
+          "playwright": {
+            "rating": "Bueno",
+            "description": "Cada vez encaja mejor, aunque depende de la madurez y gobernanza del equipo.",
+            "impact": "Puede entrar bien en empresas modernas o en transformacion, no siempre en las mas conservadoras."
+          },
+          "puppeteer": {
+            "rating": "Variable",
+            "description": "Su foco Chromium y ecosistema JS puede gustar menos en organizaciones muy estandarizadas.",
+            "impact": "Puede verse como menos alineado con modelos corporativos tradicionales."
+          },
+          "selenium": {
+            "rating": "Muy bueno",
+            "description": "Es la referencia habitual en muchos paisajes corporativos y centros de excelencia QA.",
+            "impact": "Suele reducir resistencia organizacional y reusa experiencia interna existente."
+          },
+          "raw_cdp": {
+            "rating": "Selectivo",
+            "description": "Es mas comun en plataformas expertas que en marcos enterprise generalistas.",
+            "impact": "Gran poder tecnico, menor facilidad de adopcion corporativa amplia."
+          }
+        },
+        {
+          "factor": "Complejidad mantenimiento",
+          "playwright": {
+            "rating": "Equilibrada",
+            "description": "Ofrece buen balance entre potencia y coste de operacion.",
+            "impact": "Buena opcion cuando discovery necesita escalar sin explotar el coste tecnico."
+          },
+          "puppeteer": {
+            "rating": "Moderada",
+            "description": "Puede mantenerse bien si el dominio browser es principalmente Chromium.",
+            "impact": "El coste crece cuando se necesita mas amplitud de browsers o abstracciones extra."
+          },
+          "selenium": {
+            "rating": "Mas pesada",
+            "description": "La amplitud de compatibilidad suele venir con mas piezas operativas.",
+            "impact": "Puede ser muy razonable en enterprise, aunque no suele ser la opcion mas ligera."
+          },
+          "raw_cdp": {
+            "rating": "Alta exigencia",
+            "description": "Su poder tecnico se paga con complejidad y mantenimiento mas alto.",
+            "impact": "Solo compensa si el producto realmente aprovecha ese nivel de control."
+          }
+        },
+        {
+          "factor": "Control tecnico bajo nivel",
+          "playwright": {
+            "rating": "Bueno",
+            "description": "Ofrece bastante control sin bajar al nivel mas crudo del protocolo.",
+            "impact": "Muy util para la mayoria de necesidades de discovery sin excesiva complejidad."
+          },
+          "puppeteer": {
+            "rating": "Muy bueno",
+            "description": "Tiene un encaje natural cuando se quiere acercarse mucho a Chromium/CDP.",
+            "impact": "Buena opcion intermedia entre DX y control bajo nivel."
+          },
+          "selenium": {
+            "rating": "Limitado",
+            "description": "Su fortaleza no es el control fino del runtime sino la compatibilidad amplia.",
+            "impact": "Puede quedarse corto para discovery muy orientado a observabilidad profunda."
+          },
+          "raw_cdp": {
+            "rating": "Excelente",
+            "description": "Es la opcion mas fuerte cuando el producto necesita control directo del protocolo.",
+            "impact": "Maximo poder tecnico, con coste alto de especializacion."
+          }
+        }
+      ]
+    }
+  },
+  "reachable": false,
+  "error": {
+    "type": "browser_runtime_error",
+    "category": "sandbox",
+    "message": "Chromium no pudo arrancar por restricciones de permisos o sandbox del entorno.",
+    "actionable_hint": "Ejecuta en un entorno con permisos para Chromium o prueba chromium.launch(args=['--no-sandbox']) solo en entornos controlados.",
+    "raw_error": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /home/diego/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-zCPLyU --remote-debugging-pipe --no-startup-window\n<launched> pid=17\n[pid=17][err] [0509/155523.257540:FATAL:content/browser/sandbox_host_linux.cc:41] Check failed: . shutdown: Operation not permitted (1)\nCall log:\n  - <launching> /home/diego/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-zCPLyU --remote-debugging-pipe --no-startup-window\n  - <launched> pid=17\n  - [pid=17][err] [0509/155523.257540:FATAL:content/browser/sandbox_host_linux.cc:41] Check failed: . shutdown: Operation not permitted (1)\n  - [pid=17] <gracefully close start>\n  - [pid=17] <kill>\n  - [pid=17] <will force kill>\n  - [pid=17] <process did exit: exitCode=null, signal=SIGTRAP>\n  - [pid=17] starting temporary directories cleanup\n  - [pid=17] finished temporary directories cleanup\n  - [pid=17] <gracefully close end>\n"
+  },
+  "raw_evidence": [
+    "browser_runtime_error:sandbox"
+  ]
+}

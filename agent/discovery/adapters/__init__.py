@@ -1,0 +1,2 @@
+"""Concrete browser discovery adapters."""
+

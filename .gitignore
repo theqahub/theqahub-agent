@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtualenv
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Playwright
+playwright-report/
+test-results/
+
+# Environment
+.env
+.env.local
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+# Secrets
+*.pem
+*.key

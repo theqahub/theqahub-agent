@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="6" time="5.223" timestamp="2026-05-11T01:02:04.489297" hostname="diegosanchezmartin"><testcase classname="artifacts.generated_tests.theqahub.es.20260510T230203Z.tests.test_auth_suite" name="test_ruta_protegida_redirige_o_pide_sesion" time="1.308" /><testcase classname="artifacts.generated_tests.theqahub.es.20260510T230203Z.tests.test_auth_suite" name="test_login_basico_con_credenciales" time="0.793"><failure message="AssertionError: No se encontró un campo de email/usuario&#10;assert None">browser_page = &lt;Page url='https://www.theqahub.es/dashboard'&gt;
+credentials = {'email': 'diego.sanchez@theqahub.es', 'password': '010118Jd'}
+
+    def test_login_basico_con_credenciales(browser_page, credentials):
+        if not credentials:
+            pytest.skip("No hay credenciales configuradas para validar login.")
+        browser_page.goto("https://www.theqahub.es/dashboard", wait_until="domcontentloaded")
+        email = credentials["email"]
+        password = credentials["password"]
+    
+        email_selectors = [
+            'input[type="email"]',
+            'input[name*="email" i]',
+            'input[id*="email" i]',
+            'input[autocomplete="username"]',
+            'input[name*="user" i]',
+        ]
+        password_selectors = [
+            'input[type="password"]',
+            'input[name*="password" i]',
+            'input[id*="password" i]',
+        ]
+    
+        email_selector = next((selector for selector in email_selectors if browser_page.locator(selector).count() &gt; 0), None)
+        password_selector = next((selector for selector in password_selectors if browser_page.locator(selector).count() &gt; 0), None)
+&gt;       assert email_selector, "No se encontró un campo de email/usuario"
+E       AssertionError: No se encontró un campo de email/usuario
+E       assert None
+
+artifacts/generated_tests/theqahub.es/20260510T230203Z/tests/test_auth_suite.py:40: AssertionError</failure></testcase><testcase classname="artifacts.generated_tests.theqahub.es.20260510T230203Z.tests.test_form_suite" name="test_formulario_visible_tiene_campos_interactivos" time="0.787"><failure message="AssertionError: assert 0 &gt; 0&#10; +  where 0 = &lt;bound method Locator.count of &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt;&gt;()&#10; +    where &lt;bound method Locator.count of &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt;&gt; = &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt;.count&#10; +      where &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt; = &lt;bound method Page.locator of &lt;Page url='https://www.theqahub.es/'&gt;&gt;('form')&#10; +        where &lt;bound method Page.locator of &lt;Page url='https://www.theqahub.es/'&gt;&gt; = &lt;Page url='https://www.theqahub.es/'&gt;.locator">browser_page = &lt;Page url='https://www.theqahub.es/'&gt;
+base_url = 'https://www.theqahub.es'
+
+    def test_formulario_visible_tiene_campos_interactivos(browser_page, base_url):
+        browser_page.goto(base_url, wait_until="domcontentloaded")
+&gt;       assert browser_page.locator("form").count() &gt; 0
+E       AssertionError: assert 0 &gt; 0
+E        +  where 0 = &lt;bound method Locator.count of &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt;&gt;()
+E        +    where &lt;bound method Locator.count of &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt;&gt; = &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt;.count
+E        +      where &lt;Locator frame=&lt;Frame name= url='https://www.theqahub.es/'&gt; selector='form'&gt; = &lt;bound method Page.locator of &lt;Page url='https://www.theqahub.es/'&gt;&gt;('form')
+E        +        where &lt;bound method Page.locator of &lt;Page url='https://www.theqahub.es/'&gt;&gt; = &lt;Page url='https://www.theqahub.es/'&gt;.locator
+
+artifacts/generated_tests/theqahub.es/20260510T230203Z/tests/test_form_suite.py:6: AssertionError</failure></testcase><testcase classname="artifacts.generated_tests.theqahub.es.20260510T230203Z.tests.test_form_suite" name="test_email_invalido_muestra_bloqueo_html5_o_error" time="0.760" /><testcase classname="artifacts.generated_tests.theqahub.es.20260510T230203Z.tests.test_smoke_suite" name="test_homepage_carga_y_responde" time="0.632" /><testcase classname="artifacts.generated_tests.theqahub.es.20260510T230203Z.tests.test_smoke_suite" name="test_landing_renderiza_contenido_visible" time="0.817" /></testsuite></testsuites>
